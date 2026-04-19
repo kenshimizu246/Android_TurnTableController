@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditTextPreference
+        android:defaultValue="name"
+        android:key="edittext_name"
+        android:selectAllOnFocus="true"
+        android:singleLine="true"
+        android:summary="enter your name"
+        android:title="Your name"
+        />
+</PreferenceScreen>
